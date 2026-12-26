@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">APlus Fresh</title>
+  <rect width="64" height="64" rx="14" fill="#1B4D3E"/>
+  <path d="M32 12c8 8 14 14 14 22a14 14 0 1 1-28 0c0-8 6-14 14-22z" fill="#7BC47F"/>
+  <path d="M32 20c0 10-1 18-1 24" stroke="#1B4D3E" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <path d="M32 30c-5-2-8-6-9-10 6 1 9 5 9 10z" fill="#E8F6EA"/>
+  <path d="M32 34c5-2 8-6 9-10-6 1-9 5-9 10z" fill="#E8F6EA"/>
+</svg>

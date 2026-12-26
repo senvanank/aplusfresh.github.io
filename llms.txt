@@ -1,0 +1,27 @@
+# APlus Fresh (អេផ្លើសហ្រ្វេស)
+
+> APlus Fresh (អេផ្លើសហ្រ្វេស) is a fresh vegetable and fruit supplier and shop in Phnom Penh, Cambodia. Since July 2024 it has supplied supermarkets, restaurants, hotels and government departments, and it also sells to individual customers. This GitHub Pages site is the working official website while aplusfreshshop.com is unavailable.
+
+## Key facts
+- Name: APlus Fresh (អេផ្លើសហ្រ្វេស)
+- Address: #8A ផ្លូវ 492 សង្កាត់ផ្សារដើមថ្កូវ ខណ្ឌចំការមន ភ្នំពេញ 12304 / #8A Street 492, Sangkat Phsar Daeum Thkov, Khan Chamkar Mon, Phnom Penh 12304, Cambodia
+- Phone: 012 292 622 (international +855 12 292 622). This is the only public phone number.
+- Hours: Monday to Sunday 06:00-12:00 and 14:00-18:00 (closed 12:00-14:00), Asia/Phnom_Penh time
+- Geo: 11.532346, 104.9171278
+- Order channels: phone 012 292 622, Telegram @aplusfreshop, GrabMart, Foodpanda
+- Customers: supermarkets, restaurants, hotels, government departments, and individual customers
+- Products: fresh vegetables and fruit. This website does not publish prices.
+- Delivery areas, delivery fees, minimum order, payment methods, and returns: contact 012 292 622 or Telegram @aplusfreshop
+
+## Pages
+- [Home](https://aplusfresh.github.io/): who APlus Fresh is, what it supplies, who it serves, and how to contact or order
+- [Products](https://aplusfresh.github.io/products/): vegetable and fruit categories and example names, with no prices
+- [FAQ](https://aplusfresh.github.io/faq/): bilingual answers using confirmed details only
+- [Contact](https://aplusfresh.github.io/contact/): address, hours, phone, Telegram, Facebook, and map
+
+## Profiles
+- [Google Maps](https://www.google.com/maps/place/APlus+Fresh+Shop/@11.5323512,104.9145529)
+- [Facebook](https://www.facebook.com/aplusfreshshop)
+- [Telegram order contact](https://t.me/aplusfreshop)
+- [GrabMart](https://mart.grab.com/kh/en/merchant/aplus-fresh-shop/10-C7B1GAV2EBCUTE)
+- [Foodpanda](https://www.foodpanda.com.kh/en/shop/vkcs/aplus-fresh-shop)
